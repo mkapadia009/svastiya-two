@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define Theme Variables using RGB values for Tailwind opacity support */
+:root {
+  /* Light Mode (Default) */
+  --primary: 49 197 197;        /* #31C5C5 */
+  --background: 249 250 251;    /* #F9FAFB (Off-white) */
+  --accent: 255 255 255;        /* #FFFFFF (White for cards) */
+  
+  --text-primary: 17 24 39;     /* #111827 (Deep Gray/Black) */
+  --text-secondary: 75 85 99;   /* #4B5563 */
+  --text-muted: 107 114 128;    /* #6B7280 */
+  
+  --border: 229 231 235;        /* #E5E7EB */
+}
+
+.dark {
+  /* Dark Mode */
+  --primary: 49 197 197;        /* #31C5C5 */
+  --background: 28 23 23;       /* #1C1717 (Original Dark) */
+  --accent: 41 41 41;           /* #292929 (Original Accent) */
+  
+  --text-primary: 255 255 255;  /* White */
+  --text-secondary: 209 213 219;/* Gray 300 */
+  --text-muted: 156 163 175;    /* Gray 400 */
+  
+  --border: 255 255 255;        /* Base for white with opacity */
+}
+
+/* Ensure smooth scrolling for hash links */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-text-primary transition-colors duration-300;
+}
